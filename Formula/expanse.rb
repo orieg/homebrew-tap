@@ -6,28 +6,28 @@
 class Expanse < Formula
   desc "Judy-array digital tries in Rust, with a drop-in libjudy C ABI"
   homepage "https://github.com/orieg/expanse"
-  version "0.16.0"
+  version "0.17.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/orieg/expanse/releases/download/v0.16.0/expanse-0.16.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c6e39653ded61086a30c6672bc0020aa33a831f518808ea1f2b237f34bb11d62"
+      url "https://github.com/orieg/expanse/releases/download/v0.17.0/expanse-0.17.0-aarch64-apple-darwin.tar.gz"
+      sha256 "a8daae04406a9d5fed29b639ee0458c4c64ddff2a899f619a3c0254c3faad5ee"
     end
     on_intel do
-      url "https://github.com/orieg/expanse/releases/download/v0.16.0/expanse-0.16.0-x86_64-apple-darwin.tar.gz"
-      sha256 "a0733056f175e878534a282e9f4a90651174fb2da470ab2f5520f270c77d0973"
+      url "https://github.com/orieg/expanse/releases/download/v0.17.0/expanse-0.17.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0d2251789f9a868960bcf0346773208f056acf09b44730916efe70c1961a0ed4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/orieg/expanse/releases/download/v0.16.0/expanse-0.16.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "aac498fdc05bb3a1553439d1b025de9d7a8617dd311b884b26f0ebf00354dfa1"
+      url "https://github.com/orieg/expanse/releases/download/v0.17.0/expanse-0.17.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "19b9eded46de6201c476c00d1759a007024070a2d4fed2eda14154fdc516a27a"
     end
     on_intel do
-      url "https://github.com/orieg/expanse/releases/download/v0.16.0/expanse-0.16.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a457b26092f7bd631c6c61c32ccab5d3c6e6b5f2a3fac76f25290cebe26853cb"
+      url "https://github.com/orieg/expanse/releases/download/v0.17.0/expanse-0.17.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a2e28a05cb641924d4734b95a7981f78fc2b66e84929df8db89018d2068ccb0f"
     end
   end
 
