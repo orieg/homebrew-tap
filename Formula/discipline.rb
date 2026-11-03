@@ -8,21 +8,21 @@ class Discipline < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/orieg/discipline/releases/download/v0.29.0/discipline-aarch64-apple-darwin.tar.gz"
-      sha256 "66fa51b23ef0531ea68dd68c3cc242480f0fb0a739443b7ece15fd4cdc4eeecd"
+      url "https://github.com/orieg/discipline/releases/download/v0.30.0/discipline-aarch64-apple-darwin.tar.gz"
+      sha256 "01e916d0f7f789b8dc2b58d9d3a3db03b4e6ff51b6365cdd4bb212017e79e394"
     else
-      url "https://github.com/orieg/discipline/releases/download/v0.29.0/discipline-x86_64-apple-darwin.tar.gz"
-      sha256 "0dae2892c8fe202967826a50951aa002a563eca6dafb3b56248e25f40e7ec5fd"
+      url "https://github.com/orieg/discipline/releases/download/v0.30.0/discipline-x86_64-apple-darwin.tar.gz"
+      sha256 "8892001cf9eea77e092c250d257099fb80ba0e0898e3f0e904cbf414b7f99de4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/orieg/discipline/releases/download/v0.29.0/discipline-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "52e0168078194ee5170b5ac38ae69bf589dd90042447682dd2b5dcef77573d22"
+      url "https://github.com/orieg/discipline/releases/download/v0.30.0/discipline-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9235859a6c982ef9d6dc201d71c907943088206571dd3009b5276d1faff8ee65"
     else
-      url "https://github.com/orieg/discipline/releases/download/v0.29.0/discipline-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ec84e62c4d898d5a6e1b31c723d6f8acc3d39f7702c7939d9794b11bd501cea9"
+      url "https://github.com/orieg/discipline/releases/download/v0.30.0/discipline-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "60fd6c7332df56ee9eb8a4dcad8daf5d9eb30845432dd3639fe752c16fb5e74f"
     end
   end
 
